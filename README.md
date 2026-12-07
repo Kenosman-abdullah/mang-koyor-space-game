@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/Kenosman-abdullah/mang-koyor-space-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/Kenosman-abdullah/mang-koyor-space-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
+Entry for the [make.fun bounty: Make the best space exploration game](https://make.fun/bounty/best-space-exploration-game-20261204-1200).
+
 # Stellar Drift — The Koyor Belt
 
 A complete, original space exploration game for make.fun's
